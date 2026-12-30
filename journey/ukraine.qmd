@@ -1,0 +1,17 @@
+---
+title: "Ukraine"
+subtitle: "until 2011 · Kryvyi Rih"
+description: "Degrees in pedagogy and teaching languages and literature, then administrative and community work for a nonprofit"
+image: ../images/journey/01-ukraine.jpg
+---
+
+![](../images/journey/01-ukraine.jpg){.om-photo fig-alt="Ukraine"}
+
+
+<!-- Write your story below. Delete this comment and the placeholder paragraph when you do.
+     To add more photos: upload them to images/journey/ and add a line like
+     ![A short caption](../images/journey/01-ukraine-2.jpg){.om-photo} -->
+
+[Your story about Ukraine goes here.]
+
+[← Back to the journey](index.qmd)

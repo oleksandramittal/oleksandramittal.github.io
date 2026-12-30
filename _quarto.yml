@@ -1,0 +1,53 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Oleksandra Mittal"
+  site-url: "https://oleksandramittal.com"
+  description: "Quantitative social scientist working on inequality and gender-based violence. Research, publications, journey and blog."
+  favicon: images/favicon.svg
+  draft-mode: gone
+  search: false
+  open-graph: true
+  navbar:
+    pinned: true
+    left: []
+    right:
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Journey
+        href: journey/index.qmd
+      - text: Blog
+        href: blog/index.qmd
+      - text: CV
+        href: cv.qmd
+      - text: Contact
+        href: index.qmd#contact
+      - icon: linkedin
+        href: https://www.linkedin.com/in/oleksandramittal/
+        aria-label: LinkedIn
+      - text: RG
+        href: https://www.researchgate.net/profile/Oleksandra-Mittal
+        aria-label: ResearchGate
+  page-footer:
+    left: "© 2027 Oleksandra Mittal"
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/oleksandramittal/
+        aria-label: LinkedIn
+      - text: ResearchGate
+        href: https://www.researchgate.net/profile/Oleksandra-Mittal
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    include-in-header: fonts.html
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+
+language:
+  listing-page-no-matches: "The first posts are on their way."

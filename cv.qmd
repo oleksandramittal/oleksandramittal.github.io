@@ -1,0 +1,56 @@
+---
+title: "CV"
+---
+
+::: {.om-cv}
+
+<!-- To offer a PDF download: upload your CV (without your phone number and home address) to the files folder
+     as Oleksandra_Mittal_CV.pdf, then move the download line below out of this comment.
+[Download my CV (PDF)](files/Oleksandra_Mittal_CV.pdf){.om-btn}
+-->
+
+## Positions
+
+### Associate Researcher
+[October 2026 – present]{.when}  
+Department of Sociology and Work Science, University of Gothenburg. Horizon Europe projects REFLECT (higher education and research) and VISTA (organised sport), on gender-based violence and intersectional inequalities.
+
+### Doctoral Research Fellow
+[September 2019 – July 2024]{.when}  
+Department of Teacher Education and School Research, University of Oslo.
+
+## Education
+
+### PhD in Educational Sciences, University of Oslo
+[2019 – 2025 (December 2025)]{.when}  
+Dissertation: *Educational equity revisited: Validity evidence and factors associated with narrowing socioeconomic and minority achievement gaps*. Supervisors: Research Prof. Trude Nilsen and Prof. Ronny Scherer.
+
+### MSc in Education, specialisation in Educational Research, University of Gothenburg
+[2017 – 2019]{.when}  
+University of Gothenburg Study Scholarship, funded by the Swedish Council for Higher Education.
+
+### Specialist and bachelor's degrees in Pedagogy and Methods of Secondary Education, Kryvyi Rih State Pedagogical University
+[2005 – 2010]{.when}  
+Qualification: Teacher of Language (English, German) and Foreign Literature.
+
+## Teaching
+
+### Seminar co-leader, University of Oslo
+[2021 – 2022]{.when}  
+Master's course DIFO4015, *Didaktisk forskningsmetode med praksis: analyse og framstilling av data*.
+
+## Methods and tools
+
+Survey development and cross-national survey analysis · measurement invariance and differential item functioning · multilevel modelling (HLM, MSEM, MAIHDA) · structural equation modelling · systematic review and evidence synthesis.
+
+R, Mplus, MLwiN, SPSS, Covidence, Rayyan, Open Science Framework.
+
+## Affiliations
+
+CREATE – Centre for Research on Equality in Education, University of Oslo, associated researcher (2023–2025) · European Educational Research Association (EERA), Network 9 member.
+
+## Languages
+
+English (fluent) · Ukrainian and Russian (native) · Swedish and Norwegian (B1/B2) · Hindi (B1)
+
+:::

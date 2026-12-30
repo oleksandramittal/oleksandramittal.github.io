@@ -1,0 +1,51 @@
+---
+title: "Publications"
+---
+
+## Journal articles and book chapters
+
+Mittal, O., Scherer, R., & Nilsen, T. (2022). Assessing the evidence for the comparability of socioeconomic status between students with and without immigrant background in Norway and Sweden. *Large-scale Assessments in Education, 10*(13). <https://doi.org/10.1186/s40536-022-00132-w>
+
+Mittal, O., Nilsen, T., & Björnsson, J. K. (2020). Measuring equity across the Nordic education systems—Conceptual and methodological choices as implications for educational policies. In *Equity, Equality and Diversity in the Nordic Model of Education* (pp. 43–71). Springer. <https://doi.org/10.1007/978-3-030-61648-9_3>
+
+Bergem, O. K., Nilsen, T., Mittal, O., & Ræder, H. G. (2020). Can teachers' instruction increase low-SES students' motivation to learn mathematics? In T. S. Frønes, A. Pettersen, J. Radišić, & N. Buchholtz (Eds.), *Equity, Equality and Diversity in the Nordic Model of Education*. Springer. <https://doi.org/10.1007/978-3-030-61648-9_10>
+
+## Project reports
+
+Mittal, O., & Humbert, A. L. (2026). *Intersectional multilevel analysis of the MORE4 EU-HE survey*. REFLECT Deliverable 3.1.
+
+Mergaert, L., Strid, S., Humbert, A. L., Kerremans, A., Mittal, O., Cacace, M., & Vertommen, T. (2026). *Conceptual framework on gender-based violence in organised sport*. VISTA Deliverable 3.1. <https://doi.org/10.5281/zenodo.24396563>
+
+## Theses
+
+Mittal, O. (2025). *Educational equity revisited: Validity evidence and factors associated with narrowing socioeconomic and minority achievement gaps* [Doctoral dissertation, University of Oslo]. <https://hdl.handle.net/11250/5341114>
+
+Mittal, O. (2019). *The mediating role of student's academic self-beliefs in studying educational equity: A comparison between Sweden and Ukraine in TIMSS 2011* [Master's thesis, University of Gothenburg]. <https://hdl.handle.net/2077/62909>
+
+## Under revision and in preparation
+
+Mittal, O., Nilsen, T., & Scherer, R. (under revision). Malleable factors moderating socioeconomic and minority achievement gaps: A systematic review of 60 years of research. Review protocol: <https://osf.io/xd8vj>
+
+Mittal, O., & Senden, B. (in preparation). Beyond achievement: Socioeconomic inequalities in students' affective outcomes and the mediating role of school and family factors – state-of-the-art review.
+
+Mittal, O. (in preparation). Objectivity in the construction and use of international large-scale assessments: Through the prism of standpoint epistemologies.
+
+## Conference presentations
+
+**2025** · QRM (Quantitative Research Methods in Education), University of Gothenburg. Mittal, O., Scherer, R., & Nilsen, T. Assessing the evidence for the comparability of socioeconomic status between students with and without immigrant background in Norway and Sweden.
+
+**2025** · QRM (Quantitative Research Methods in Education), University of Gothenburg. Mittal, O., Nilsen, T., & Scherer, R. Malleable factors moderating socioeconomic and minority achievement gaps: A systematic review of 60 years of research.
+
+**2023** · ECER (European Conference on Educational Research), University of Glasgow. Mittal, O., Nilsen, T., & Scherer, R. Malleable factors moderating educational equity and equality in schools: A systematic review of evidence from 50 years.
+
+**2022** · ECER, Yerevan State University (online). Mittal, O. Do academic self-beliefs mediate educational equity? Finding meta-analytic evidence in the international large-scale assessment data.
+
+**2022** · NERA (Nordic Educational Research Association), University of Iceland, Reykjavík. Mittal, O., Scherer, R., & Nilsen, T. Assessing the evidence for the comparability of socioeconomic status across students with and without immigrant background in Norway and Sweden.
+
+**2022** · NERA, University of Iceland, Reykjavík. Mittal, O., Nilsen, T., & Bjørnsson, J. K. Measuring educational equity across the Nordics. Methodological choices as implications for educational policies.
+
+**2021** · 9th IEA International Research Conference, Dubai. Mittal, O., Nilsen, T., & Bjørnsson, J. K. Measuring educational equity across Nordic countries. Conceptual and methodological choices as implications for educational policies.
+
+**2021** · ECER, Geneva (online). Mittal, O., Scherer, R., & Nilsen, T. Measuring socioeconomic status across ethnic majority and minorities in PISA 2018: Testing household possessions index for differential item functioning.
+
+**2021** · 19th Biennial EARLI Conference, University of Gothenburg (online). Mittal, O., & Nilsen, T. Measuring equity across the Nordics: Methodological choices as implications for educational policies.

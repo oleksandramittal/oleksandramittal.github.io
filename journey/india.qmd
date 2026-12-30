@@ -1,0 +1,17 @@
+---
+title: "India"
+subtitle: "2011–2014 · Kota, Delhi and Gurgaon"
+description: "Teaching English and running activities with children, youth and women at Utkarsh Sansthan, a shelter home and community NGO in Kota"
+image: ../images/journey/02-india.jpg
+---
+
+![](../images/journey/02-india.jpg){.om-photo fig-alt="India"}
+
+
+<!-- Write your story below. Delete this comment and the placeholder paragraph when you do.
+     To add more photos: upload them to images/journey/ and add a line like
+     ![A short caption](../images/journey/02-india-2.jpg){.om-photo} -->
+
+[Your story about India goes here.]
+
+[← Back to the journey](index.qmd)

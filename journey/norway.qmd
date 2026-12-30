@@ -1,0 +1,17 @@
+---
+title: "Norway"
+subtitle: "2019–2023 · Oslo"
+description: "PhD in Educational Sciences at the University of Oslo, completed in 2025"
+image: ../images/journey/05-norway.jpg
+---
+
+![](../images/journey/05-norway.jpg){.om-photo fig-alt="Norway"}
+
+
+<!-- Write your story below. Delete this comment and the placeholder paragraph when you do.
+     To add more photos: upload them to images/journey/ and add a line like
+     ![A short caption](../images/journey/05-norway-2.jpg){.om-photo} -->
+
+[Your story about Norway goes here.]
+
+[← Back to the journey](index.qmd)

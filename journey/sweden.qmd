@@ -1,0 +1,17 @@
+---
+title: "Sweden"
+subtitle: "2017–2019 · Gothenburg"
+description: "MSc in Educational Research, on a university study scholarship"
+image: ../images/journey/04-sweden.jpg
+---
+
+![](../images/journey/04-sweden.jpg){.om-photo fig-alt="Sweden"}
+
+
+<!-- Write your story below. Delete this comment and the placeholder paragraph when you do.
+     To add more photos: upload them to images/journey/ and add a line like
+     ![A short caption](../images/journey/04-sweden-2.jpg){.om-photo} -->
+
+[Your story about Sweden goes here.]
+
+[← Back to the journey](index.qmd)

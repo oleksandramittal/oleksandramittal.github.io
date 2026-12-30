@@ -1,0 +1,17 @@
+---
+title: "Sweden again"
+subtitle: "2023– · Gothenburg"
+description: "Completing the PhD, then a move into sociology as Associate Researcher on REFLECT and VISTA, on gender-based violence in universities and sport"
+image: ../images/journey/06-sweden-again.jpg
+---
+
+![](../images/journey/06-sweden-again.jpg){.om-photo fig-alt="Sweden again"}
+
+
+<!-- Write your story below. Delete this comment and the placeholder paragraph when you do.
+     To add more photos: upload them to images/journey/ and add a line like
+     ![A short caption](../images/journey/06-sweden-again-2.jpg){.om-photo} -->
+
+[Your story about Sweden again goes here.]
+
+[← Back to the journey](index.qmd)

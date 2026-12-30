@@ -1,0 +1,18 @@
+---
+title: "Title of your first post"
+description: "One or two sentences that make people want to read on."
+date: 2027-01-01
+categories: [Reflections]
+image: ../../../images/blog/first-post.jpg
+draft: true
+---
+
+<!-- HOW TO PUBLISH A POST
+1. Write your text below in plain Markdown (blank line between paragraphs, ## for a heading).
+2. Pick one category: Research notes, Reflections or Travel.
+3. Change "draft: true" to "draft: false" (or delete that line). Drafts are not published.
+4. For a new post, copy this whole folder, rename it (e.g. 2027-02-14-kota-memories) and edit index.qmd.
+5. Photos: put them in this post's folder and add  ![Caption](photo-name.jpg)
+-->
+
+Your text goes here.

@@ -1,0 +1,18 @@
+---
+title: "Blog"
+subtitle: "Research notes, reflections and travel"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: grid
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  fields: [image, date, title, description, categories]
+page-layout: full
+title-block-banner: false
+---
+
+::: {.om-empty}
+The first posts are on their way.
+:::

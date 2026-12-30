@@ -1,0 +1,145 @@
+---
+pagetitle: "Oleksandra Mittal · Quantitative Social Scientist"
+description: "Quantitative social scientist working on inequality and gender-based violence in education, universities and organised sport."
+page-layout: custom
+listing:
+  id: home-posts
+  contents: blog/posts
+  sort: "date desc"
+  type: grid
+  max-items: 3
+  fields: [image, date, title, categories]
+  image-height: 200px
+---
+
+```{=html}
+<section class="om-hero">
+<svg class="om-circles" aria-hidden="true" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMid slice">
+<circle cx="1120" cy="235" r="140" fill="#F2B33D" fill-opacity="0.55"></circle>
+<circle cx="1290" cy="235" r="140" fill="#1F6B66" fill-opacity="0.22"></circle>
+<circle cx="1205" cy="350" r="140" fill="#B5412A" fill-opacity="0.22"></circle>
+</svg>
+<div class="om-wrap">
+<div class="om-hero-inner">
+<div class="om-hero-text">
+<p class="om-eyebrow">Quantitative Social Scientist<span class="dot">·</span>Survey data and multilevel modeling<span class="dot">·</span>University of Gothenburg</p>
+<h1>Inequality and gender-based violence</h1>
+<ul class="om-pills"><li>Schools</li><li>Higher education</li><li>Organised sport</li></ul>
+<p>Welcome to my page!</p>
+<p>I am an Associate Researcher at the Department of Sociology and Work Science, University of Gothenburg, and hold a PhD in Educational Sciences from the University of Oslo. My path to research went through Ukraine, India, Kenya, Sweden and Norway, and each place shaped the questions I ask about equity, equality, and justice. Here you will find my research, and the stories behind it.</p>
+</div>
+<div class="om-portrait"><img src="images/portrait.jpg" alt="Portrait of Oleksandra Mittal"></div>
+</div>
+</div>
+</section>
+
+<div class="om-wrap">
+<section id="research" class="om-section" style="padding-top: 40px">
+<div class="om-research-head">
+<h2 class="om-h2">What I work on</h2>
+<div class="om-bridge"><span class="edu">Education</span><span class="arrow" aria-hidden="true">⟷</span><span class="soc">Sociology</span></div>
+<p>My training is in educational research and my current post is in sociology. My research, however, has always been interdisciplinary: I studied inequalities in Nordic schools and globally while integrating sociological theories of justice with quantitative analysis of large-scale cross-national data. I currently work on two Horizon Europe projects on gender-based violence and intersectional inequalities in academia and organised sport.</p>
+</div>
+<div class="om-cards">
+<a class="om-card c-terracotta" href="research.html#measurement" style="text-decoration:none;color:inherit"><p class="om-label">Measurement</p><h3>Measuring inequality fairly</h3><p>Whether measures of disadvantage mean the same thing across groups and countries, in PISA and TIMSS.</p></a>
+<a class="om-card c-saffron" href="research.html#evidence-synthesis" style="text-decoration:none;color:inherit"><p class="om-label">Evidence synthesis</p><h3>What narrows the gaps</h3><p>A systematic review of 211 studies over six decades on school factors and achievement gaps.</p></a>
+<a class="om-card c-teal" href="research.html#gender-based-violence" style="text-decoration:none;color:inherit"><p class="om-label">Gender-based violence</p><h3>Violence in universities and sport</h3><p>Gender-based violence and intersectional inequalities in higher education, research and organised sport, in the Horizon Europe projects REFLECT and VISTA.</p></a>
+<a class="om-card c-aubergine" href="research.html#intersectional-methods" style="text-decoration:none;color:inherit"><p class="om-label">Intersectional methods</p><h3>Where inequalities meet</h3><p>Multilevel models that show how gender, social class and migration background combine, rather than looking at each one alone.</p></a>
+</div>
+</section>
+
+<section id="publications" class="om-section" style="padding-bottom: 96px">
+<div class="om-head-row"><h2 class="om-h2">Selected publications</h2><a class="om-more" href="publications.html">All publications →</a></div>
+<ul class="om-pubs">
+<li style="--c: #B5412A">Mittal, O., &amp; Humbert, A. L. (2026). <em>Intersectional multilevel analysis of the MORE4 EU-HE survey</em>. REFLECT Deliverable 3.1.</li>
+<li style="--c: #2B1D2A">Mergaert, L., Strid, S., Humbert, A. L., Kerremans, A., Mittal, O., Cacace, M., &amp; Vertommen, T. (2026). <em>Conceptual framework on gender-based violence in organised sport</em>. VISTA Deliverable 3.1. <a href="https://doi.org/10.5281/zenodo.24396563">https://doi.org/10.5281/zenodo.24396563</a></li>
+<li style="--c: #F2B33D">Mittal, O., Scherer, R., &amp; Nilsen, T. (2022). Assessing the evidence for the comparability of socioeconomic status between students with and without immigrant background in Norway and Sweden. <em>Large-scale Assessments in Education, 10</em>(13). <a href="https://doi.org/10.1186/s40536-022-00132-w">https://doi.org/10.1186/s40536-022-00132-w</a></li>
+<li style="--c: #1F6B66">Mittal, O., Nilsen, T., &amp; Björnsson, J. K. (2020). Measuring equity across the Nordic education systems—Conceptual and methodological choices as implications for educational policies. In <em>Equity, Equality and Diversity in the Nordic Model of Education</em> (pp. 43–71). Springer. <a href="https://doi.org/10.1007/978-3-030-61648-9_3">https://doi.org/10.1007/978-3-030-61648-9_3</a></li>
+</ul>
+</section>
+</div>
+
+<section id="journey" class="om-journey">
+<div class="om-wrap">
+<h2 class="om-h2">Six stops, <em>one question</em></h2>
+<p class="intro">Each place added a new way of looking at fairness. Every stop opens into a short story with photos.</p>
+<ol class="om-stops">
+<li class="om-stop" style="--r: -2deg">
+<div class="polaroid"><img src="images/journey/01-ukraine.jpg" alt="Ukraine" loading="lazy"></div>
+<span class="num">01</span>
+<span class="place">Ukraine · until 2011</span>
+<span class="city">Kryvyi Rih</span>
+<span class="line">Degrees in pedagogy and teaching languages and literature, then administrative and community work for a nonprofit</span>
+<a href="journey/ukraine.html">Read the story →</a>
+</li>
+<li class="om-stop" style="--r: 1.5deg">
+<div class="polaroid"><img src="images/journey/02-india.jpg" alt="India" loading="lazy"></div>
+<span class="num">02</span>
+<span class="place">India · 2011–2014</span>
+<span class="city">Kota, Delhi and Gurgaon</span>
+<span class="line">Teaching English and running activities with children, youth and women at Utkarsh Sansthan, a shelter home and community NGO in Kota</span>
+<a href="journey/india.html">Read the story →</a>
+</li>
+<li class="om-stop" style="--r: -1deg">
+<div class="polaroid"><img src="images/journey/03-kenya.jpg" alt="Kenya" loading="lazy"></div>
+<span class="num">03</span>
+<span class="place">Kenya · 2014–2017</span>
+<span class="city">Nairobi</span>
+<span class="line">Life abroad with a young family, and the decision to return to research, with a return to India (Jaipur) in 2016</span>
+<a href="journey/kenya.html">Read the story →</a>
+</li>
+<li class="om-stop" style="--r: 2deg">
+<div class="polaroid"><img src="images/journey/04-sweden.jpg" alt="Sweden" loading="lazy"></div>
+<span class="num">04</span>
+<span class="place">Sweden · 2017–2019</span>
+<span class="city">Gothenburg</span>
+<span class="line">MSc in Educational Research, on a university study scholarship</span>
+<a href="journey/sweden.html">Read the story →</a>
+</li>
+<li class="om-stop" style="--r: -1.5deg">
+<div class="polaroid"><img src="images/journey/05-norway.jpg" alt="Norway" loading="lazy"></div>
+<span class="num">05</span>
+<span class="place">Norway · 2019–2023</span>
+<span class="city">Oslo</span>
+<span class="line">PhD in Educational Sciences at the University of Oslo, completed in 2025</span>
+<a href="journey/norway.html">Read the story →</a>
+</li>
+<li class="om-stop" style="--r: 1deg">
+<div class="polaroid"><img src="images/journey/06-sweden-again.jpg" alt="Sweden again" loading="lazy"></div>
+<span class="num">06</span>
+<span class="place">Sweden again · 2023–</span>
+<span class="city">Gothenburg</span>
+<span class="line">Completing the PhD, then a move into sociology as Associate Researcher on REFLECT and VISTA, on gender-based violence in universities and sport</span>
+<a href="journey/sweden-again.html">Read the story →</a>
+</li>
+</ol>
+</div>
+</section>
+
+<div class="om-wrap">
+<section id="blog" class="om-section" style="padding-top: 96px; padding-bottom: 96px">
+<div class="om-head-row"><h2 class="om-h2">From the blog</h2>
+<div class="om-cat-pills"><a class="research" href="blog/index.html#category=Research%20notes">Research notes</a><a class="reflections" href="blog/index.html#category=Reflections">Reflections</a><a class="travel" href="blog/index.html#category=Travel">Travel</a></div></div>
+```
+
+::: {#home-posts}
+:::
+
+::: {.om-empty}
+The first posts are on their way.
+:::
+
+```{=html}
+</section>
+</div>
+
+<section id="contact" class="om-talk">
+<div class="om-wrap">
+<div><p class="big">Let's <em>talk</em></p><a class="email" href="mailto:oleksandra.mittal@outlook.com">oleksandra.mittal@outlook.com</a></div>
+<div class="om-btns">
+<a class="om-btn" href="https://www.linkedin.com/in/oleksandramittal/"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a>
+<a class="om-btn" href="https://www.researchgate.net/profile/Oleksandra-Mittal">ResearchGate</a>
+</div>
+</div>
+</section>
+```

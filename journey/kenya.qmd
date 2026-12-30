@@ -1,0 +1,17 @@
+---
+title: "Kenya"
+subtitle: "2014–2017 · Nairobi"
+description: "Life abroad with a young family, and the decision to return to research, with a return to India (Jaipur) in 2016"
+image: ../images/journey/03-kenya.jpg
+---
+
+![](../images/journey/03-kenya.jpg){.om-photo fig-alt="Kenya"}
+
+
+<!-- Write your story below. Delete this comment and the placeholder paragraph when you do.
+     To add more photos: upload them to images/journey/ and add a line like
+     ![A short caption](../images/journey/03-kenya-2.jpg){.om-photo} -->
+
+[Your story about Kenya goes here.]
+
+[← Back to the journey](index.qmd)

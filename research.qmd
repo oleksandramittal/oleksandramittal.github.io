@@ -1,0 +1,26 @@
+---
+title: "Research"
+subtitle: "Inequality in education, and gender-based violence in universities and organised sport"
+---
+
+::: {.om-page-lede}
+My training is in educational research and my current post is in sociology. I use large-scale survey data, measurement models and multilevel modelling to study how inequalities are produced, measured and experienced.
+:::
+
+## Measuring inequality fairly {#measurement}
+
+Do measures of disadvantage mean the same thing across groups and countries? In my doctoral research I tested the comparability of socioeconomic status measures between students with and without immigrant background in Norway and Sweden (PISA 2018), using measurement invariance and differential item functioning. I also examined how the way equity is defined and measured changes the conclusions drawn about Nordic education systems (TIMSS 2015).
+
+## What narrows the gaps {#evidence-synthesis}
+
+A systematic review of empirical research from the 1960s to 2022 on school policies, practices and interventions that may narrow socioeconomic and minority achievement gaps. I screened 8,766 records and coded 211 studies, including randomised controlled trials and quasi-experimental designs.
+
+## Gender-based violence in universities and sport {#gender-based-violence}
+
+Since October 2026 I have worked on two Horizon Europe projects at the University of Gothenburg. **REFLECT** studies gender-based violence and intersectional inequalities in higher education and research institutions, and **VISTA** studies gender-based violence in organised sport. My work includes the development of EU-wide surveys and the conceptual framework for measuring gender-based violence in organised sport.
+
+## Where inequalities meet {#intersectional-methods}
+
+Intersectional multilevel models (MAIHDA) show how gender, social class, migration background and other positions combine, rather than looking at each one alone. I am using this approach in an analysis of the MORE4 survey of researchers in 31 European countries.
+
+[See all publications →](publications.qmd)
